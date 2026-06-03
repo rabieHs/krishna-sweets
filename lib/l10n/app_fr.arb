@@ -1,0 +1,58 @@
+{
+  "@@locale": "fr",
+  "appName": "Krishna Sweets & Snacks",
+  "tagline": "Savourez la tradition à chaque délicieuse bouchée",
+
+  "tabHome": "Accueil",
+  "tabShop": "Boutique",
+  "tabOffers": "Offres",
+  "tabAccount": "Compte",
+  "tabContact": "Contact",
+
+  "login": "Connexion",
+  "register": "Créer un compte",
+  "logout": "Déconnexion",
+  "email": "E-mail",
+  "password": "Mot de passe",
+  "name": "Nom complet",
+  "phone": "Téléphone",
+  "forgotPassword": "Mot de passe oublié ?",
+  "continueAsGuest": "Continuer en tant qu'invité",
+  "continueWithGoogle": "Continuer avec Google",
+  "dontHaveAccount": "Vous n'avez pas de compte ?",
+  "alreadyHaveAccount": "Vous avez déjà un compte ?",
+
+  "bestsellers": "Meilleures ventes",
+  "newArrivals": "Nouveautés",
+  "categories": "Catégories",
+  "viewAll": "Voir tout",
+  "search": "Rechercher un produit",
+
+  "catSweets": "Douceurs traditionnelles",
+  "catSnacks": "Snacks salés",
+  "catFestive": "Spécialités de fête",
+
+  "addToCart": "Ajouter au panier",
+  "cart": "Panier",
+  "checkout": "Commander",
+  "emptyCart": "Votre panier est vide",
+  "total": "Total",
+  "subtotal": "Sous-total",
+  "quantity": "Quantité",
+
+  "myOrders": "Mes commandes",
+  "myAddresses": "Mes adresses",
+  "addAddress": "Ajouter une adresse",
+  "language": "Langue",
+  "english": "English",
+  "french": "Français",
+
+  "contactUs": "Contactez-nous",
+  "callUs": "Appelez-nous",
+  "emailUs": "Écrivez-nous",
+  "findUs": "Nous trouver",
+
+  "loading": "Chargement…",
+  "retry": "Réessayer",
+  "errorGeneric": "Une erreur est survenue"
+}

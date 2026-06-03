@@ -1,0 +1,26 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isAdmin() {
+      return request.auth != null &&
+        firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // Product and category images: anyone may read; only admins may write.
+    match /products/{productId}/{file=**} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /categories/{categoryId}/{file=**} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /banners/{file=**} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+  }
+}

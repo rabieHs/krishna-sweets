@@ -1,0 +1,75 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+    function isAdmin() {
+      return isSignedIn() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // Users can read/write their own doc. Admins can read any.
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if isOwner(uid);
+      allow update: if isOwner(uid) || isAdmin();
+      allow delete: if isAdmin();
+
+      match /addresses/{addressId} {
+        allow read, write: if isOwner(uid);
+      }
+      match /cart/{itemId} {
+        allow read, write: if isOwner(uid);
+      }
+    }
+
+    // Products: public read. Admins only for writes.
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isAdmin();
+
+      // Reviews: anyone signed in may write their own review doc.
+      match /reviews/{reviewId} {
+        allow read: if true;
+        allow create, update: if isSignedIn()
+          && reviewId == request.auth.uid;
+        allow delete: if isOwner(reviewId) || isAdmin();
+      }
+    }
+
+    // Categories: public read. Admins only for writes.
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Banners / offers: public read.
+    match /banners/{bannerId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Orders: owner and admin can read; owner can create; only admin can update
+    // status / payment_status. The payment flow (Cloud Function or admin)
+    // updates payment_status via server-side privileges.
+    match /orders/{orderId} {
+      allow create: if isSignedIn()
+        && request.resource.data.userId == request.auth.uid;
+      allow read: if isAdmin()
+        || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // App-wide config (store hours, phone numbers, etc.)
+    match /config/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+  }
+}

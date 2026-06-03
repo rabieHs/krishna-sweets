@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "925306990538",
+    "project_id": "fottsphare",
+    "storage_bucket": "fottsphare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925306990538:android:64e65b1ce0520f7ff52933",
+        "android_client_info": {
+          "package_name": "com.fansphere.fansphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqnBLn1KAlMsIuRP-Qz65ymPpZ7wceMvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925306990538:android:085a2e3ec989a831f52933",
+        "android_client_info": {
+          "package_name": "com.krishnasweetsparis.krishna_sweets"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqnBLn1KAlMsIuRP-Qz65ymPpZ7wceMvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

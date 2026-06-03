@@ -1,0 +1,58 @@
+{
+  "@@locale": "en",
+  "appName": "Krishna Sweets & Snacks",
+  "tagline": "Taste the tradition with every delightful bite",
+
+  "tabHome": "Home",
+  "tabShop": "Shop",
+  "tabOffers": "Offers",
+  "tabAccount": "Account",
+  "tabContact": "Contact",
+
+  "login": "Log in",
+  "register": "Create account",
+  "logout": "Log out",
+  "email": "Email",
+  "password": "Password",
+  "name": "Full name",
+  "phone": "Phone",
+  "forgotPassword": "Forgot password?",
+  "continueAsGuest": "Continue as guest",
+  "continueWithGoogle": "Continue with Google",
+  "dontHaveAccount": "Don't have an account?",
+  "alreadyHaveAccount": "Already have an account?",
+
+  "bestsellers": "Bestsellers",
+  "newArrivals": "New Arrivals",
+  "categories": "Categories",
+  "viewAll": "View all",
+  "search": "Search sweets & snacks",
+
+  "catSweets": "Traditional Sweets",
+  "catSnacks": "Savory Snacks",
+  "catFestive": "Festive Specials",
+
+  "addToCart": "Add to cart",
+  "cart": "Cart",
+  "checkout": "Checkout",
+  "emptyCart": "Your cart is empty",
+  "total": "Total",
+  "subtotal": "Subtotal",
+  "quantity": "Quantity",
+
+  "myOrders": "My orders",
+  "myAddresses": "My addresses",
+  "addAddress": "Add address",
+  "language": "Language",
+  "english": "English",
+  "french": "Français",
+
+  "contactUs": "Contact us",
+  "callUs": "Call us",
+  "emailUs": "Email us",
+  "findUs": "Find us",
+
+  "loading": "Loading…",
+  "retry": "Retry",
+  "errorGeneric": "Something went wrong"
+}
